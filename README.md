@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=210&section=header&text=omarek386.github.io&fontSize=42&fontColor=FFFFFF&fontAlignY=38&desc=GitHub%20Pages%20Root%20%E2%80%A2%20omarkhalifa.me&descSize=18&descAlignY=60&descColor=D8EAEA" alt="omarek386.github.io — GitHub Pages Root for omarkhalifa.me" width="100%" />
+<img src="assets/banner.svg" alt="omarek386.github.io — GitHub Pages Root for omarkhalifa.me" width="100%" />
 
 <p>
   <a href="https://omarkhalifa.me">
@@ -200,5 +200,5 @@ flowchart LR
 ---
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,50:396685,100:79ADAD&height=100&section=footer" alt="Footer wave" width="100%" />
+  <img src="assets/footer.svg" alt="Footer wave" width="100%" />
 </div>
